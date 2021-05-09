@@ -3,8 +3,9 @@
 The repository can be cloned using :
 
 	git clone https://github.com/rosietastic/Enoch-Root
-	or downloaded from
-	https://github.com/rosietastic/Enoch-Root.git
+
+or downloaded from
+		https://github.com/rosietastic/Enoch-Root.git
 
 The libenoch dynamic shared library can be created and installed by
 
