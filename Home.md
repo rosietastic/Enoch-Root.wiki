@@ -1,4 +1,4 @@
-Welcome to the Enoch-Root wiki!
+**Welcome to the Enoch-Root wiki!**
 
 A repository to house cryptographic developments for real world use. Utilising a shared dynamic library of core functions, utility code interfaces with essential hardware to deliver solutions. 
 
@@ -6,7 +6,7 @@ The use of One Time Pads may promise mathematically "perfect encryption", but im
 
 Current developments include:
 
-libenoch : dynamic Linux library that supports core encryption, OTP generation, decryption, and assessment functions
+	libenoch : dynamic Linux library that supports core encryption, OTP generation, decryption, and assessment functions
 
-er : "encrypt right" / "enoch root" one time pad management command line utility
+	er : "encrypt right" / "enoch root" one time pad management command line utility
 
