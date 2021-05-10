@@ -12,7 +12,7 @@ Throughout the below scenarios and proposed steps, the phrases "securely held", 
 **Challenge #1**
 You want to generate a fixed length one time pad by means of random numbers from a TrueRNG3 (or the standard /dev/random device if a HRNG is not present). This one time pad is to be used for future file encryption usage. 
 
-Proposal
+Solution
 > er -G -s512M -pnew.otp
 
 The produced one time pad is securely held, to be used only once, and safely distributed to the intended recipient of the forthcoming encrypted file. 
@@ -24,7 +24,7 @@ Later, the one time pad can be used to encrypt the clear file.
 **Challenge #2**
 You want to encrypt a clear file by dynamically creating a one time pad (of the same length as the clear file) by using random numbers from the TrueRNG3 device (or the standard /dev/random device if a HRNG is not present). This is the only time the one time pad will be used to encrypt. 
 
-Proposal
+Solution
 > er -E -iclear.inp -pnew.otp -oencrypted.out
 
 The produced one time pad is generated and used to encrypt the plain file. The one time pad is securely held, and safely distributed to the intended recipient by a different means than that used to transmit the produced encrypted file. 
@@ -32,7 +32,7 @@ The produced one time pad is generated and used to encrypt the plain file. The o
 **Challenge #3**
 You want to encrypt a clear file by encrypting using an existing one time pad (of at least the same length as the clear file) by using a previously created one time pad. This is the only time the one time pad will be used to encrypt. 
 
-Proposal
+Solution
 > er -E -iclear.inp -pexisting.otp -oencrypted.out
 
 The produced one time pad is generated and used to encrypt the plain file. The one time pad is securely held, and safely distributed to the intended recipient by a different means than that used to transmit the produced encrypted file. 
@@ -58,6 +58,7 @@ Away from the gaze of interrogation, the original clear file can of course be de
 **Challenge #5**
 Comfort needs to be gained that a one time pad is constructed of random numbers, that are "random enough" to repel attack. 
 
+Solution 
 > er -P -pexisting.otp
 
 Tests are performed that result in an overall assessment of the composition of the one time pad. 
