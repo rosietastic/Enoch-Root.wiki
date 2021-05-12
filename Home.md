@@ -1,8 +1,8 @@
 **Welcome to the Enoch-Root wiki!**
 
-A repository to house cryptographic developments for real world use. Utilising a shared dynamic library of core functions, utility code interfaces with essential hardware to deliver solutions. 
+A repository to house cryptographic developments for real world use. Utilising a shared dynamic library of core functions, included utility code interfaces with essential hardware to deliver solutions. 
 
-The use of One Time Pads may promise mathematically "perfect encryption", but implementation challenges often blight this lofty aim. Tools aim to extend standard features with usable "plausible deniability" and a detailed assessment of "random numbers" which underpins this form of encryption. 
+The use of One Time Pads may promise mathematically "perfect encryption", but implementation challenges often blight this lofty aim. The tools aim to extend standard features with usable "plausible deniability" and by providing a detailed assessment of "random numbers" comfort can be gained in this form of encryption. 
 
 Current developments include:
 
