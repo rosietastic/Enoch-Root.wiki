@@ -10,4 +10,4 @@ Current developments include:
 
 **er** : "encrypt right" / "enoch root" one time pad management command line utility
 
-
+Contact me (Paul Rose / "_**rosietastic**_") : rosietastic@lavabit.com
